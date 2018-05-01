@@ -1,6 +1,6 @@
 # Freegeoip Discontinuation
 
-Freegeoip has been deprecated in favor of Ipstack. ( see [Important Announcement](https://github.com/apilayer/freegeoip/)) ).
+Freegeoip has been deprecated in favor of Ipstack. ( see [Important Announcement](https://github.com/apilayer/freegeoip/) ).
 
 If you are using the default configuration, no changes should be necessary. If you have specified `:freegeoip` in your configuration as the `ip_lookup` you MUST update your configuration to use a different lookup, regardless of the version of geocoder you are using.
 
